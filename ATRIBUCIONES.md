@@ -6,8 +6,6 @@ ViceVibe es un proyecto independiente. Esta edición se distribuye para Windows 
 
 La base es [gta6-tiktok-mod de dimovitus](https://github.com/dimovitus/gta6-tiktok-mod/tree/81de24846b9feb5e6bc358466a86fe1418df60c7). Se usaron el proyecto Rust, la integración del teléfono con Luau, la captura de WebView2 y la composición sobre la textura D3D12 del teléfono. Se conserva el [README del autor](https://github.com/dimovitus/gta6-tiktok-mod/blob/81de24846b9feb5e6bc358466a86fe1418df60c7/README.md) en el paquete como documento histórico. Sus cifras e instrucciones no describen pruebas de ViceVibe.
 
-Se revisó el árbol de esa revisión y su contenido mediante Git. No se encontró un archivo de licencia ni una concesión explícita en el README, el manifiesto o las fuentes de esa revisión. No se asigna una licencia al mod por analogía con las bibliotecas. Los avisos de las dependencias se aplican a sus componentes correspondientes.
-
 ## Dependencias y entorno
 
 - El teléfono muestra la [web de TikTok](https://www.tiktok.com/) en un WebView2. La cuenta, los permisos y las acciones siguen en el sitio. El paquete no incluye contenidos, cuentas ni la aplicación móvil de TikTok.
